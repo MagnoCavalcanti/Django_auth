@@ -1,0 +1,7 @@
+{% extends 'base.html' %}
+{% block title %}Painel{% endblock %}
+{% block conteudo %}
+  <h2>Painel Geral</h2>
+  <p>Bem-vindo, {{ user.get_full_name|default:user.username }}!</p>
+  <p>Esta página é visível apenas para funcionários logados.</p>
+{% endblock %}
